@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/finished-games/static/css/main.511036fa.css",
-    "main.js": "/finished-games/static/js/main.cfd95135.js",
+    "main.js": "/finished-games/static/js/main.c89e2a2d.js",
     "index.html": "/finished-games/index.html",
     "main.511036fa.css.map": "/finished-games/static/css/main.511036fa.css.map",
-    "main.cfd95135.js.map": "/finished-games/static/js/main.cfd95135.js.map"
+    "main.c89e2a2d.js.map": "/finished-games/static/js/main.c89e2a2d.js.map"
   },
   "entrypoints": [
     "static/css/main.511036fa.css",
-    "static/js/main.cfd95135.js"
+    "static/js/main.c89e2a2d.js"
   ]
 }
