@@ -27,6 +27,24 @@ const gamesData = [
         imgLoc: `/img/Planet Zoo 2.jpg`
     },
     {
+        title: `Grand Theft Auto VI`,
+        score: 7,
+        year: 2026,
+        beaten: 1,
+        lastPlayed: 2026,
+        comment: `It's good I guess! Some of the missions are crazy but the NPCs are all unlikable and the final couple of chapters are dull. Vehicle deformation is crazy good. Shooting never felt great. My disappointment confirmed I will never support exclusively digital releases.`,
+        imgLoc: `/img/Grand Theft Auto VI.jpg`
+    },
+    {
+        title: `Flock Around`,
+        score: 5,
+        year: 2026,
+        beaten: 1,
+        lastPlayed: 2026,
+        comment: `I never like photography games that score based on how much the subject takes up in the frame. Farming the shinies was tiring, but the areas are nice, good bird variety, audio effects and character customisation. The co-op element itself was also quite bad. At least it's cheap! My journey into friendshlop...`,
+        imgLoc: `/img/Flock Around.jpg`
+    },
+    {
         title: `Lumines Arise`,
         score: 7,
         year: 2025,
