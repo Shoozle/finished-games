@@ -1,5 +1,14 @@
 const gamesData = [
     {
+        title: `Proverbs`,
+        score: 6,
+        year: 2024,
+        beaten: 1,
+        lastPlayed: 2027,
+        comment: `Got it to 98% completion just before New Year's Day just so I could finish it on the first of January to make my "on track for 365 games this year" joke. Too simple but some great proverbs and history lessons. "When the corn decreases, the pig increases."`,
+        imgLoc: `/img/Proverbs.jpg`
+    },
+    {
         title: `Dredge`,
         score: 5,
         year: 2023,
